@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ProofFoundry.CacheVault
+PackageVersion: 1.2.0
+Platform:
+- Windows.Desktop
+MinimumOSVersion: 10.0.17763.0
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{5B7C2E1A-9D3F-4C8B-A6E2-CA7E5A017110}_is1'
+AppsAndFeaturesEntries:
+- DisplayName: Cache Vault
+  Publisher: The Proof Foundry
+  ProductCode: '{5B7C2E1A-9D3F-4C8B-A6E2-CA7E5A017110}_is1'
+ReleaseDate: 2026-12-18
+Installers:
+- Architecture: x64
+  InstallerUrl: https://cachevault.theprooffoundry.com/releases/CacheVault-Setup-1.2.0.exe
+  InstallerSha256: B5165E993447DF093E593A92730016E1DF42AF6E7B95F018FB97BB56C5964DAD
+ManifestType: installer
+ManifestVersion: 1.28.0
